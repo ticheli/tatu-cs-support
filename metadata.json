@@ -1,0 +1,6 @@
+{
+  "name": "TTU CS Student Support",
+  "description": "Intelligent student support platform and chatbot for the Department of Computer Science at Tamale Technical University",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
